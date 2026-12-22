@@ -1,6 +1,6 @@
 {
   "name": "@camsol.io/camcode",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Fast QR code, Data Matrix and barcode reader for the browser and Node, built on zxing-cpp (WebAssembly), with a camera scanner",
   "keywords": [
     "qr",
@@ -15,8 +15,8 @@
     "code128"
   ],
   "license": "MIT",
-  "author": "Camsol Services GmbH",
-  "homepage": "https://github.com/camsol-io/camcode#readme",
+  "author": "Camsol Services GmbH (https://camsol.io)",
+  "homepage": "https://camsol.io/en/blog/open-source-qr-code-scanner-camcode/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/camsol-io/camcode.git"
