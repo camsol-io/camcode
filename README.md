@@ -8,6 +8,8 @@ camcode uses [zxing-cpp](https://github.com/zxing-cpp/zxing-cpp) through [zxing-
 npm install @camsol.io/camcode
 ```
 
+Made by [Camsol](https://camsol.io). Why we built it and how it performs: [blog post](https://camsol.io/en/blog/open-source-qr-code-scanner-camcode/) ([German](https://camsol.io/blog/open-source-qr-code-scanner-camcode/)). Package: [npm](https://www.npmjs.com/package/@camsol.io/camcode).
+
 ## Scan an image
 
 ```js
@@ -99,4 +101,4 @@ npm test
 
 ## License
 
-MIT, Camsol Services GmbH. zxing-wasm is MIT, zxing-cpp is Apache-2.0.
+MIT, [Camsol Services GmbH](https://camsol.io). zxing-wasm is MIT, zxing-cpp is Apache-2.0.
